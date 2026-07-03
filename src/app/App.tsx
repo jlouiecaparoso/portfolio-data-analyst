@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowRight, Mail, Linkedin, Facebook, Github, Database, BarChart2, BrainCircuit, FileSpreadsheet, LineChart, Search, Menu, X } from "lucide-react";
+import { ArrowRight, Mail, Linkedin, Facebook, Github, BarChart2, BrainCircuit, FileSpreadsheet, LineChart, Search, Menu, X } from "lucide-react";
 
 const HERO_IMG = "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1800&h=900&fit=crop&auto=format";
 const ABOUT_IMG = "/profile.png";
@@ -16,12 +16,6 @@ const foundation = [
     tag: "Real Foundation",
     desc: "Gathering, verifying, and structuring information from across the web — sourcing details, cross-checking facts, and compiling them into organized, usable spreadsheets.",
     tools: ["Sourcing", "Verification", "Compilation"],
-  },
-  {
-    title: "HR / Recruitment Data Handling",
-    tag: "Real Foundation",
-    desc: "At Toyota Butuan City I screened resumes, tracked candidates, and coordinated interview schedules — keeping recruitment records organized, consistent, and up to date.",
-    tools: ["Candidate Tracking", "Scheduling", "Records"],
   },
   {
     title: "Spreadsheet Organization",
@@ -61,7 +55,6 @@ const learning = [
 const skills = [
   { icon: FileSpreadsheet, label: "Data Foundation", items: ["Data entry & accuracy", "Spreadsheet organization", "Excel & Google Sheets", "Quality / consistency checks"] },
   { icon: Search, label: "Research", items: ["Web research & sourcing", "Fact verification", "Information compiling", "Structured note-keeping"] },
-  { icon: Database, label: "HR Data Handling", items: ["Resume screening", "Candidate tracking", "Interview scheduling", "Record keeping"] },
   { icon: BarChart2, label: "Learning: Analysis", items: ["Data cleaning in Sheets", "Formulas & pivot tables", "Sorting & filtering", "Summarizing findings"] },
   { icon: LineChart, label: "Learning: SQL", items: ["Basic SELECT queries", "Filtering with WHERE", "Grouping data", "Reading table structure"] },
   { icon: BrainCircuit, label: "Learning: Visualization", items: ["Looker Studio basics", "Power BI basics", "Simple, readable charts", "Trend spotting"] },
@@ -70,8 +63,7 @@ const skills = [
 const timeline = [
   { year: "2025", role: "Assistant Marketing Coordinator / Admin Staff", org: "LetzMarket", note: "Canada (Remote)" },
   { year: "2024–2025", role: "Social Media Manager", org: "No Boundaries Marketing Group", note: "USA (Remote)" },
-  { year: "2023–2024", role: "Human Resource Staff", org: "Toyota Butuan City", note: "Butuan City, PH" },
-  { year: "2022", role: "BS Information System", org: "Caraga State University", note: "Graduated" },
+  { year: "2026", role: "BS Information System", org: "Caraga State University", note: "Graduated" },
 ];
 
 function NavBar({ active, setActive }: { active: string; setActive: (s: string) => void }) {
@@ -198,8 +190,7 @@ function Hero() {
             className="mt-6 mb-10"
           >
             I'm John Louie — building data analysis skills (Excel, Google Sheets,
-            SQL, visualization) on a foundation of hands-on data entry, web research,
-            and HR data handling. Detail-oriented and accuracy-focused.
+            SQL, visualization) on a foundation of hands-on data entry, web research, and spreadsheet work. Detail-oriented and accuracy-focused.
           </p>
           <div className="flex flex-wrap gap-4">
             <a
@@ -433,7 +424,7 @@ function About() {
               <p>
                 I'm John Louie Caparoso, an aspiring data analyst based in Agusan
                 del Norte, Philippines. My foundation is hands-on data work — data
-                entry, web research, and HR/recruitment data handling — where being
+                entry, web research, and spreadsheet organization — where being
                 detail-oriented and accuracy-focused matters every single day.
               </p>
               <p>
@@ -444,8 +435,7 @@ function About() {
                 what I can do.
               </p>
               <p>
-                My background spans HR recruitment, social media management, and
-                marketing coordination, with a BS in Information System from Caraga State
+                My background spans social media management and marketing coordination, with a BS in Information System from Caraga State
                 University. I work well independently and in a team, and I'm
                 committed to delivering careful, reliable results.
               </p>
@@ -488,8 +478,7 @@ function Contact() {
             <br />detail-focused hand?
           </h2>
           <p style={{ fontFamily: "'Libre Franklin', sans-serif", color: "#6f6354", fontSize: "0.95rem", lineHeight: 1.75, maxWidth: "46ch" }} className="mb-12">
-            I'm available for entry-level data work — data entry, web research,
-            spreadsheet organization, and HR data handling — while I keep growing
+            I'm available for entry-level data work — data entry, web research, and spreadsheet organization — while I keep growing
             my data analysis skills. If that's a fit, I'd love to hear from you.
           </p>
 
